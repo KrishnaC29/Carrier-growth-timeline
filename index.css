@@ -1,0 +1,84 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing: border-box;
+}
+.main-cont{
+    height:100vh;
+    width:100vw;
+    background-color:#202020;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.growth-timeline{
+    width:99%;
+    min-height:50%;
+    background-color:#f9fafb;
+    border:1px solid black;
+    display:flex;
+    flex-direction:column;
+    align-items: center;
+}
+.points-cont{
+    width:90%;
+    display:flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    margin-top:50px;
+}
+.point-1{
+    height:20px;
+    width:20px;
+    border-radius:90px;
+    border:none;
+    background-color:#008ec8;
+}
+.time-line{
+    width:95%;
+    height:5px;
+    margin-top:30px;
+    background-image: linear-gradient(45deg, #1798cc, #26bc91);
+    position:relative;
+}
+.time-card-cont{
+    width:90%;
+    display:flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    gap:50px;
+    position:absolute;
+    top:264px;
+}
+.time-growth-card{
+    width:260px;
+    min-height:180px;
+    border-radius:15px;
+    background-color: #fdfdfe;
+    display:flex;
+    flex-direction:column;
+    align-items: center;
+    padding:15px;
+    border-top:8px solid #d7f5f55e;
+}
+p{
+    margin-top:20px;
+    font-size: 17px;
+    text-align: center;
+    color:#000000a4;
+    font-family: "Roboto", sans-serif;
+    font-weight: 500;
+}
+h3{
+    color:#0e93ca;
+    margin-top:10px;
+    font-size:20px;
+    font-family: "Roboto", sans-serif;
+    font-weight:700;
+
+}
